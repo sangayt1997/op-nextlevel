@@ -42,21 +42,24 @@
   - [ ] 1D Dynamic Programming (Memoization vs. Tabulation)
   - [ ] 2D Dynamic Programming (Knapsack, LCS)
 
+## 🐍 Python Interview Practice
+
+The [`python/`](python/README.md) collection contains 40 curated, solution-free interview
+prompts organized by difficulty. Every prompt includes a target API, constraints, and test cases.
+The [`python/algo-dsa/`](python/algo-dsa/README.md) workspace is reserved for reusable algorithm
+and data-structure implementations written from scratch.
+
 ---
 
 ## 📁 Repository Structure
 
 ```text
 op-nextlevel/
-├── 01-arrays-and-strings/
-│   ├── python/
-│   │   └── sliding_window.py
-│   ├── java/
-│   │   └── SlidingWindow.java
-│   └── typescript/
-│       └── slidingWindow.ts
-├── 02-linked-lists/
-├── 03-stacks-and-queues/
-├── 04-trees-and-graphs/
-├── 05-dynamic-programming/
+├── python/
+│   ├── Easy/       # 12 foundation prompts
+│   ├── Medium/     # 21 core interview prompts
+│   ├── Hard/       # 7 advanced prompts
+│   ├── algo-dsa/   # Algorithm and data-structure workspace
+│   └── README.md
 └── README.md
+```
