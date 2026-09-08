@@ -1,5 +1,7 @@
 # Python Interview Practice
 
+For beginner concept notes and runnable examples, see [Python Basics](docs/README.md).
+
 This collection contains prompts only: no hints, walkthroughs, or solutions. Problems are
 paraphrased from classic interview patterns and grouped by typical difficulty.
 
